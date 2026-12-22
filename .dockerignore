@@ -1,0 +1,10 @@
+.git
+.github
+.vscode
+.idea
+bin
+dist
+coverage
+*.test
+.env
+.env.*
